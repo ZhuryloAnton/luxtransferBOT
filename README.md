@@ -78,3 +78,4 @@ taxi-demand-bot/
 | Gare Centrale trains | Simulated schedule (integrate CFL GTFS for live data) |
 | Luxembourg events | Curated static list (extend with events API) |
 # luxtransferBOT
+# luxtransferBOT

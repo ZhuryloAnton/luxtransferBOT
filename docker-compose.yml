@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  taxi-bot:
+    build: .
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - taxi_data:/app/data
+
+volumes:
+  taxi_data:
